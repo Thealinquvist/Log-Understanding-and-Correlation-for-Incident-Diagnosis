@@ -1,0 +1,5 @@
+remove_top_k,n_events,collapsed_ratio
+1,8,0.0
+3,8,0.0
+5,8,0.125
+10,8,0.375
