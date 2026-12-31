@@ -22,6 +22,19 @@
 | 三级分流可零漏报 | 直出 5% + 深挖 2% + 丢弃段补召回 → 漏报 0，人工复核约 16% |
 | 纯时间窗口拼接会过度合并 | 30 分钟窗口把 4 个独立事件并成 1 个（纯度 1.000→0.842） |
 
+## 真实数据验证（第三轮，Mordor）
+
+354,229 条真实 Windows 事件 / 7 个 Mimikatz 变种 / 正例 20 条，7 折留一跨 campaign：
+
+| 方法 | 遮蔽工具名 | Recall@100 | 捞全所需复盘量 |
+|---|---|---|---|
+| 关键词规则 | 否 | 0.571 | 20.4% |
+| 关键词规则 | 是 | 0.048 | 60.4% |
+| **LUCID 模型** | 否 | 0.143 | 5.1% |
+| **LUCID 模型** | **是** | **0.543** | **2.6%** |
+
+抹掉工具名后规则崩 91%，模型反而升 280%——模型学的是"稀有进程访问 lsass"这个行为模式，规则只认名字。详见 [results3/REPORT3.md](results3/REPORT3.md)。
+
 ## 复现
 
 ```bash
@@ -32,6 +45,9 @@ python3 src/exp2_models_v3.py        # 第二轮 A
 python3 src/exp2b_hybrid.py          # 第二轮 B
 python3 src/exp2c_representation.py  # 第二轮 C
 python3 src/exp3_event.py            # 第二轮 D
+python3 src/mordor_parse.py          # 真实数据解析（30 个 Mordor 包 → 115 万条）
+python3 src/exp3_real.py             # 第三轮：表1 + 遮蔽消融
+python3 src/exp3_plots.py            # 第三轮：图 + APT29 攻击链
 ```
 
 CPU 单机全程约 12 分钟，无需 GPU。

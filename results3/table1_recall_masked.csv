@@ -1,0 +1,15 @@
+recall@50,recall@100,recall@500,recall@1000,recall@5000,n_pos,k_to_full,pop,campaign,method,mask
+0.0,0.0,0.75,1.0,1.0,4,507,53698,LSASS_campaign_01,LUCID-文本模型,True
+0.0,0.0,0.0,0.0,0.0,4,30901,53698,LSASS_campaign_01,关键词规则,True
+1.0,1.0,1.0,1.0,1.0,3,23,42482,LSASS_campaign_02,LUCID-文本模型,True
+0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333,3,23389,42482,LSASS_campaign_02,关键词规则,True
+0.0,0.8,0.8,0.8,1.0,5,4646,41954,LSASS_campaign_03,LUCID-文本模型,True
+0.0,0.0,0.0,0.0,0.0,5,22066,41954,LSASS_campaign_03,关键词规则,True
+1.0,1.0,1.0,1.0,1.0,2,5,40568,LSASS_campaign_04,LUCID-文本模型,True
+0.0,0.0,0.0,0.0,0.0,2,19211,40568,LSASS_campaign_04,关键词规则,True
+1.0,1.0,1.0,1.0,1.0,2,17,59707,LSASS_campaign_05,LUCID-文本模型,True
+0.0,0.0,0.0,0.0,0.0,2,48364,59707,LSASS_campaign_05,关键词规则,True
+0.0,0.0,0.0,0.0,1.0,2,3482,58096,LSASS_campaign_06,LUCID-文本模型,True
+0.0,0.0,0.0,0.0,0.0,2,34192,58096,LSASS_campaign_06,关键词规则,True
+0.0,0.0,1.0,1.0,1.0,2,442,57724,LSASS_campaign_07,LUCID-文本模型,True
+0.0,0.0,0.0,0.0,0.0,2,35907,57724,LSASS_campaign_07,关键词规则,True

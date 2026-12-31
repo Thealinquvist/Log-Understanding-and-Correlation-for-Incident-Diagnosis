@@ -3,3 +3,6 @@ data/corpus.csv
 __pycache__/
 *.pyc
 .DS_Store
+data/mordor/*.zip
+data/mordor/parsed.csv.gz
+data/mordor/meta_*.yaml
